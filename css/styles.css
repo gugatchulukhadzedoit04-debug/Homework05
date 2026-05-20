@@ -86,3 +86,80 @@ h1 {
     font-size: 14px;
     font-weight: 500;
 }
+
+.destinations {
+    width: 1320px;
+    height: 505px;
+    margin: 100px auto;
+}
+
+.destinations-heading{
+    color: #05073C;
+    font-size: 30px;
+    font-weight: 700;
+    padding-top: 7.5px;
+    padding-left: 15px;
+    padding-bottom: 45px;
+    line-height: 45px;
+}
+
+.seeall{
+    float: right;
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.image-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 300px;
+    top: 10px;
+    left: 12px;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.paris, .bali{
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+
+.rome, .tokyo{
+    margin: 0px 30px;
+}
+
+.city {
+    position: absolute;
+    color: #ffffff;
+}
+
+.pos-paris{
+    top: 15px;
+    left: 12px;
+}
+
+.pos-bali{
+    bottom: 14px;
+    left: 12px;
+}
+
+.pos-bangkok{
+    top: 12px;
+    right: 15px;
+}
+
+.pos-cappadocia{
+    right: 16px;
+    bottom: 15px;
+}
+
+.pos-singapore, .pos-rome, .pos-phuket, .pos-tokyo{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+
