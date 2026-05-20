@@ -48,4 +48,11 @@ table {
 
 a {
     text-decoration: none;
+	cursor: pointer;
+}
+
+button {
+	border: none;
+	cursor: pointer;
+	background-color: #fff;
 }

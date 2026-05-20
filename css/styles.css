@@ -1,46 +1,43 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 body{
     font-family: "Inter", sans-serif;
-    max-width: 1920px;
 }
 
 header {
+    position: relative;
+    background-color: white;
     height: 88px;
+    width: 100%;
+    position: sticky;
+    top: 0;
 }
 
 .logo {
+    position: absolute;
     padding-left: 79px;
     padding-top: 28px;
     padding-bottom: 28px;
-    display: inline-block;
 }
 
-.nav-container {
-    max-width: 594px;
-    height: 44px;
-    display: inline-block;
+.nav-bar{
+    height: 88px;
+    padding: 27px 113px;
     float: right;
-    padding-right: 64px;
-    padding-top: 27px;
-    padding-bottom: 17px;
 }
 
-.nav-buttons {
-    font-size: 15px;
-    border: none;
-    background-color: #fff;
-    cursor: pointer;
+button{
     font-weight: 400;
+    font-size: 15px;
+    color: #05073C;
+    padding: 0px 30px;
 }
 
-.login {
-    font-size: 14px;
-    border: none;
+.login{
+    width: 83px;
     color: #fff;
     font-weight: 500;
-    background-color: #EB662B;
-    margin-right: 50px;
-    border-radius: 200px;
+    line-height: 28px;
     padding: 12px 21px;
-    cursor: pointer;
+    background: #EB662B;
+    border-radius: 200px;
 }
